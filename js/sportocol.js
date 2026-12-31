@@ -437,8 +437,8 @@
         figure.style.transform = '';
         return;
       }
-      const scrollShift = Math.min(48, window.scrollY * 0.08);
-      figure.style.transform = `translate3d(${pointerX * 10}px, ${scrollShift + pointerY * 8}px, 0)`;
+      const scrollShift = Math.min(18, window.scrollY * 0.04);
+      figure.style.transform = `translate3d(${pointerX * 8}px, ${scrollShift + pointerY * 5}px, 0)`;
     };
 
     const request = () => {

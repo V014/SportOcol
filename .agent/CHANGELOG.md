@@ -1,5 +1,10 @@
 # SportOcol Changelog
 
+## [2.1.1] — 2026-12-31 — Desktop Hero Headline Clearance Fix
+### Fixed
+- Moved desktop `.hero-poster__headline-wrap` out of `position: absolute` into its own full-width grid row (`grid-column: 1 / -1; grid-row: 1`) directly above the 3-column specs + track-spike photograph row so the image never blocks `"The Business Behind The Game"` or `"Chasing The Passion"`.
+- Tightened desktop hero photo frame (`aspect-ratio: 4 / 3.7`, zero negative margins) and toned down parallax travel so the image stays cleanly framed on scroll.
+
 ## [2.1.0] — 2026-12-31 — Realistic Faceless Sports Photography Upgrade
 ### Changed
 - Replaced all 3 cartoon/vector illustrations (`hero-athlete.jpg`, `athlete-dark.jpg`, `athlete-torch.jpg`) with authentic, non-cartoon sports photography cropped cleanly from SportOcol's grand-opening campaign posters plus a documentary relay baton exchange close-up:
