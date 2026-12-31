@@ -119,6 +119,15 @@ button {
   outline-offset: 3px;
 }
 
+.hide-sm {
+  display: none;
+}
+@media (min-width: 640px) {
+  .hide-sm {
+    display: inline;
+  }
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
