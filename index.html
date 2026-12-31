@@ -85,7 +85,14 @@
         <!-- Center Stage: Headline behind Fading Faceless Athlete + Flanking Specs -->
         <div class="hero-poster__stage">
           <div class="hero-poster__headline-wrap">
-            <p class="hero-poster__kicker">The Business Behind The Game</p>
+            <p class="hero-poster__kicker" style="display:inline-flex;align-items:center;gap:0.75rem;justify-content:center;flex-wrap:wrap;padding-left:0;">
+              <span>The Business Behind The Game</span>
+              <span class="chevron-badge" aria-hidden="true">
+                <svg viewBox="0 0 40 16" fill="none">
+                  <path d="M2 2L8 8L2 14M11 2L17 8L11 14M20 2L26 8L20 14M29 2L35 8L29 14" stroke="currentColor" stroke-width="3" stroke-linecap="square"/>
+                </svg>
+              </span>
+            </p>
             <h1 class="hero-poster__display">
               Chasing <span class="accent-dot">The</span> Passion
             </h1>
@@ -93,7 +100,13 @@
 
           <div class="hero-poster__figure" data-parallax-figure>
             <div class="hero-poster__figure-halo" aria-hidden="true"></div>
-            <img src="images/hero-athlete.jpg" alt="Stylized anonymous sprinter in crimson athletic techwear mid-stride" width="768" height="1024" fetchpriority="high" />
+            <div class="hero-poster__photo-frame">
+              <img src="images/editorial/runner-spikes.jpg" alt="Close-up documentary photograph of a runner's calves and white track spike sole lifting off a terracotta running track" width="1414" height="1380" fetchpriority="high" />
+              <div class="hero-poster__photo-tag">
+                <span><span class="dot-live" aria-hidden="true"></span>Track Reality · MW</span>
+                <span>01 / Start Line</span>
+              </div>
+            </div>
           </div>
 
           <aside class="hero-specs hero-specs--left" aria-label="Consulting specifications">
@@ -219,7 +232,7 @@
 
         <div class="dark-showcase__grid">
           <div class="fading-athlete-dark reveal">
-            <img src="images/athlete-dark.jpg" alt="Anonymous track strategist holding a metallic relay baton emerging from dark background" width="768" height="1024" loading="lazy" />
+            <img src="images/editorial/strobe-sprinter-crimson.jpg" alt="High-contrast black-and-white stroboscopic action photograph of a sprinter exploding forward with crimson eye-bar accent and track spikes" width="1414" height="990" loading="lazy" />
             <div class="fading-athlete-dark__caption mono-meta">
               <span>Unit 01—03</span>
               <span>Strategy · Pace · Execution</span>
@@ -301,21 +314,9 @@
             </div>
           </article>
 
-          <!-- Right Card: New Year Card Steel Blue + Terracotta Track Lanes -->
+          <!-- Right Card: Slate Blue + Sculptural Crimson Ribbon Track (Grand-Opening Poster) -->
           <article class="editorial-card editorial-card--track" data-audience-tabs>
-            <!-- Curved Running Track Lanes SVG -->
-            <svg class="track-lanes-svg" viewBox="0 0 800 320" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M-20 340 C 160 120, 480 70, 840 70 L 840 340 Z" fill="#CC5E4D" />
-              <path d="M-20 340 C 180 148, 495 100, 840 100" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.2" />
-              <path d="M-20 340 C 215 182, 515 136, 840 136" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.2" />
-              <path d="M-20 340 C 250 220, 540 176, 840 176" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.2" />
-              <path d="M-20 340 C 295 260, 565 222, 840 222" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.2" />
-              <text x="295" y="294" fill="rgba(255,255,255,0.7)" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="34">5</text>
-              <text x="380" y="294" fill="rgba(255,255,255,0.7)" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="34">4</text>
-              <text x="465" y="294" fill="rgba(255,255,255,0.7)" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="34">3</text>
-              <text x="550" y="294" fill="rgba(255,255,255,0.7)" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="34">2</text>
-              <text x="635" y="294" fill="rgba(255,255,255,0.7)" font-family="Barlow Condensed, sans-serif" font-weight="800" font-size="34">1</text>
-            </svg>
+            <img src="images/editorial/track-ribbon.jpg" alt="" class="track-ribbon-bg" aria-hidden="true" loading="lazy" />
 
             <div style="position:relative;z-index:2;">
               <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.25rem;">
@@ -368,7 +369,13 @@
       <div class="container">
         <div class="ethos-grid">
           <div class="fading-athlete-light reveal">
-            <img src="images/athlete-torch.jpg" alt="Anonymous athlete from behind lifting a glowing stylized flame torch" width="768" height="1024" loading="lazy" />
+            <div class="photo-frame-editorial">
+              <img src="images/editorial/relay-baton.jpg" alt="Close-up documentary sports photograph of two athletes' hands exchanging a brushed metallic relay baton over a terracotta track" width="768" height="1024" loading="lazy" />
+              <div class="photo-frame-editorial__meta mono-meta">
+                <span>Relay Handoff</span>
+                <span>Partnership · Execution</span>
+              </div>
+            </div>
           </div>
 
           <div class="reveal reveal-delay-1">

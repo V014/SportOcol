@@ -35,11 +35,11 @@ Three purposeful voices echoing the posters and holiday cards:
 
 ## Signature Visual Motifs
 - **Four Speed Bars**: Derived from the SportOcol logo beneath the wordmark; used for hero dividers, active nav underlines, and section transitions.
+- **Four Forward Chevrons (`>>>>`)**: Directly echoing SportOcol's grand-opening campaign posters; used as crisp kinetic accents beside display kickers, section headers, and action cues.
 - **ECG Heartbeat Pulse**: Single glowing crimson line sweeping across transition dividers (Christmas card reference).
-- **Curved Track Lanes (1–5)**: Steel-blue & terracotta sweeping lane arcs framing the audience/CTA bands (New Year card reference).
+- **Curved Track Lanes (1–5) & Aerial Track Geometry**: Steel-blue & terracotta sweeping lane arcs framing the audience/CTA bands (New Year & grand-opening poster references).
 - **Technical Poster Grid**: Subtle 48px–64px hairline gridlines on obsidian dark bands and studio light edges, paired with crisp flanking spec labels.
-- **Speckled Kinetic Rings**: Interlocking gradient ring artwork with subtle grain in the dark consultancy showcase panel.
-- **Faceless Fading Figures**: Dynamic, anonymous athletic figures positioned behind/within poster compositions using CSS radial + linear `mask-image` fades and seamless background matching (`#EBEBEB` light / `#111113` dark).
+- **Photorealistic Anonymous Athletes**: Real documentary sports photography (macro track spike crops, monochrome stroboscopic sprinter on obsidian with crimson accent pop, relay baton handoff close-up, aerial overhead shadow track) faded cleanly into `#EBEBEB` light and `#111113` dark surfaces — zero cartoons or visible faces.
 
 ## Motion Language
 - `--ease-sprint`: `cubic-bezier(0.22, 1, 0.36, 1)` — crisp launch, athletic deceleration.

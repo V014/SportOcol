@@ -1,5 +1,17 @@
 # SportOcol Changelog
 
+## [2.1.0] — 2026-12-31 — Realistic Faceless Sports Photography Upgrade
+### Changed
+- Replaced all 3 cartoon/vector illustrations (`hero-athlete.jpg`, `athlete-dark.jpg`, `athlete-torch.jpg`) with authentic, non-cartoon sports photography cropped cleanly from SportOcol's grand-opening campaign posters plus a documentary relay baton exchange close-up:
+  - `images/editorial/runner-spikes.jpg` (Home hero — low-angle calves & track spike sole on terracotta track)
+  - `images/editorial/strobe-sprinter-crimson.jpg` (Home dark grid, Services hero, Contact card — real B&W stroboscopic sprinter color-graded with SportOcol crimson eye-bar & spikes)
+  - `images/editorial/track-ribbon.jpg` (Home slate-blue Audience card — sculptural crimson ribbon track lanes 1–4)
+  - `images/editorial/relay-baton.jpg` (Home ethos — documentary close-up of metallic relay baton handoff, zero faces)
+  - `images/editorial/cleat-macro.jpg` (Services & About — hyper-detailed macro athletic cleat heel)
+  - `images/editorial/track-bars.jpg` (About — terracotta track lanes ascending into growth bar-chart columns)
+- Added SportOcol's signature 4-chevron (`>>>>`) forward speed badge matching the grand-opening campaign posters.
+- Updated `.agent/AGENT.md`, `.agent/DESIGN_SYSTEM.md`, and `.agent/FEATURES.md` to codify photorealistic anonymity guidelines.
+
 ## [2.0.0] — 2026-12-31 — Modern Sporty Redesign
 ### Added
 - Created `.agent/` documentation workspace (`AGENT.md`, `SPECS.md`, `SCENARIOS.md`, `FEATURES.md`, `DESIGN_SYSTEM.md`, `CHANGELOG.md`).

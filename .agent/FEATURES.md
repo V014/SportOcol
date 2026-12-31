@@ -7,7 +7,7 @@ Status key: `DONE` · `IN_PROGRESS` · `PLANNED` · `BACKLOG`
 | ID | Feature / Function | Page(s) | Status | Notes / Location |
 | --- | --- | --- | --- | --- |
 | F01 | Official SportOcol wordmark & standalone `O` mark (light + dark variants) | All | DONE | `images/brand/` |
-| F02 | Custom faceless athletic illustrations fading into section backgrounds | Home, About, Services, Contact | DONE | `images/hero-athlete.jpg`, `athlete-dark.jpg`, `athlete-torch.jpg` |
+| F02 | Realistic faceless sports photography (cropped grand-opening posters + relay handoff close-up; zero cartoon vectors) | Home, About, Services, Contact | DONE | `images/editorial/` |
 | F03 | Sticky glass-editorial header with scroll state & crimson active indicator | All | DONE | `css/sportocol.css`, `js/sportocol.js` |
 | F04 | Mobile slide-over navigation drawer with `Escape` & scroll lock | All | DONE | `initNav()` in `js/sportocol.js` |
 | F05 | Global instant search overlay (`Ctrl+K` / `/`) indexing services, audiences, pages | All | DONE | `initSearch()` in `js/sportocol.js` |

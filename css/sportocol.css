@@ -228,6 +228,31 @@ button {
   letter-spacing: -0.02em;
 }
 
+/* Brand 4-Chevron Forward Mark (echoing SportOcol grand-opening posters) */
+.chevron-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0.22rem 0.55rem;
+  background: var(--brand-crimson);
+  color: #ffffff;
+  border-radius: 2px;
+  vertical-align: middle;
+}
+.chevron-badge svg {
+  width: 34px;
+  height: 14px;
+  display: block;
+}
+.chevron-badge--dark {
+  background: var(--ink-primary);
+  color: #ffffff;
+}
+.chevron-badge--pulse {
+  background: var(--brand-pulse);
+  color: #ffffff;
+}
+
 /* Brand 4-Bar Speed Mark (echoing the SportOcol logo) */
 .speed-bars {
   display: flex;
@@ -896,37 +921,72 @@ button {
   color: var(--brand-crimson);
 }
 
-/* Center Faceless Athlete Fading into Background */
+/* Center Photographic Hero Frame (real documentary sports photography) */
 .hero-poster__figure {
   position: relative;
   z-index: 3;
-  width: min(76vw, 390px);
-  margin: -1.8rem auto -1rem;
-  pointer-events: none;
+  width: min(88vw, 415px);
+  margin: -0.5rem auto 0;
   will-change: transform;
 }
-.hero-poster__figure img {
+.hero-poster__photo-frame {
+  position: relative;
+  aspect-ratio: 4 / 4.25;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #23201e;
+  box-shadow: 0 32px 72px -28px rgba(14, 14, 16, 0.42), 0 0 0 1px rgba(14, 14, 16, 0.08);
+}
+.hero-poster__photo-frame img {
   width: 100%;
-  height: auto;
-  object-fit: contain;
-  mix-blend-mode: multiply;
-  filter: contrast(1.04);
-  -webkit-mask-image:
-    radial-gradient(ellipse 68% 72% at 50% 44%, #000 56%, transparent 98%),
-    linear-gradient(to bottom, #000 72%, transparent 100%);
-  -webkit-mask-composite: source-in;
-  mask-image:
-    radial-gradient(ellipse 68% 72% at 50% 44%, #000 56%, transparent 98%),
-    linear-gradient(to bottom, #000 72%, transparent 100%);
-  mask-composite: intersect;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  filter: contrast(1.06) saturate(0.96);
+  transition: transform 0.7s var(--ease-sprint);
+}
+.hero-poster__photo-frame:hover img {
+  transform: scale(1.03);
+}
+.hero-poster__photo-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(14, 14, 16, 0.56) 0%, transparent 42%);
+  pointer-events: none;
+}
+.hero-poster__photo-tag {
+  position: absolute;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.85rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.92);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+.hero-poster__photo-tag .dot-live {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand-pulse);
+  margin-right: 0.4rem;
+  box-shadow: 0 0 8px var(--brand-pulse);
 }
 .hero-poster__figure-halo {
   position: absolute;
-  inset: 14% 12% 24%;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(230, 33, 63, 0.16), transparent 68%);
+  inset: 10% -6% 12%;
+  border-radius: 28px;
+  background: radial-gradient(circle, rgba(204, 94, 77, 0.24), transparent 72%);
   z-index: -1;
-  filter: blur(22px);
+  filter: blur(26px);
 }
 
 /* Hairline Technical Spec Side Columns (desktop flanking the runner) */
@@ -1015,8 +1075,8 @@ button {
   }
   .hero-poster__figure {
     grid-column: 2;
-    width: min(100%, 445px);
-    margin: 3.8rem auto -2.8rem;
+    width: min(100%, 425px);
+    margin: 5.4rem auto -1rem;
   }
   .hero-specs--left {
     grid-column: 1;
@@ -1268,9 +1328,8 @@ button {
 
 .fading-athlete-dark {
   position: relative;
-  max-width: 440px;
+  max-width: 520px;
   margin-inline: auto;
-  pointer-events: none;
 }
 .fading-athlete-dark img {
   width: 100%;
@@ -1278,19 +1337,17 @@ button {
   border-radius: 6px;
   mix-blend-mode: lighten;
   -webkit-mask-image:
-    radial-gradient(ellipse 70% 74% at 50% 45%, #000 54%, transparent 98%),
-    linear-gradient(to bottom, #000 68%, transparent 100%);
+    radial-gradient(ellipse 84% 84% at 52% 52%, #000 62%, transparent 100%),
+    linear-gradient(to bottom, #000 78%, transparent 100%);
   -webkit-mask-composite: source-in;
   mask-image:
-    radial-gradient(ellipse 70% 74% at 50% 45%, #000 54%, transparent 98%),
-    linear-gradient(to bottom, #000 68%, transparent 100%);
+    radial-gradient(ellipse 84% 84% at 52% 52%, #000 62%, transparent 100%),
+    linear-gradient(to bottom, #000 78%, transparent 100%);
   mask-composite: intersect;
 }
 .fading-athlete-dark__caption {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 1rem;
+  position: relative;
+  margin-top: 0.75rem;
   display: flex;
   justify-content: space-between;
   border-top: 1px solid var(--rule-dark-strong);
@@ -1399,13 +1456,25 @@ button {
   min-height: 360px;
 }
 .editorial-card--track {
-  background: var(--brand-slate);
+  background: #6c96a2;
   color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.2);
-  min-height: 360px;
+  border-color: rgba(255, 255, 255, 0.22);
+  min-height: 410px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+}
+.track-ribbon-bg {
+  position: absolute;
+  right: -2%;
+  top: -4%;
+  width: min(76%, 430px);
+  height: auto;
+  pointer-events: none;
+  opacity: 0.92;
+  -webkit-mask-image: radial-gradient(ellipse 78% 78% at 56% 48%, #000 56%, transparent 98%);
+  mask-image: radial-gradient(ellipse 78% 78% at 56% 48%, #000 56%, transparent 98%);
+  z-index: 1;
 }
 .editorial-card--crimson {
   background: var(--brand-pulse);
@@ -1540,9 +1609,41 @@ button {
     gap: 4rem;
   }
 }
+.photo-frame-editorial {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--rule-light);
+  box-shadow: var(--shadow-soft);
+  background: var(--surface-obsidian);
+}
+.photo-frame-editorial img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.65s var(--ease-sprint);
+}
+.photo-frame-editorial:hover img {
+  transform: scale(1.03);
+}
+.photo-frame-editorial__meta {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.8rem 1.15rem 0.9rem;
+  background: linear-gradient(to top, rgba(14, 14, 16, 0.78), transparent);
+  color: rgba(255, 255, 255, 0.92);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
 .fading-athlete-light {
   position: relative;
-  max-width: 440px;
+  max-width: 470px;
   margin-inline: auto;
 }
 .fading-athlete-light img {
@@ -1665,17 +1766,28 @@ button {
 }
 .page-hero__bg-figure {
   position: absolute;
-  right: -2%;
-  bottom: -14%;
-  width: min(44vw, 420px);
-  opacity: 0.24;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: min(46vw, 480px);
+  opacity: 0.42;
   pointer-events: none;
   z-index: 1;
 }
 .page-hero__bg-figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
   mix-blend-mode: lighten;
-  -webkit-mask-image: radial-gradient(ellipse 68% 72% at 50% 45%, #000 50%, transparent 98%);
-  mask-image: radial-gradient(ellipse 68% 72% at 50% 45%, #000 50%, transparent 98%);
+  -webkit-mask-image: linear-gradient(to left, #000 35%, transparent 100%);
+  mask-image: linear-gradient(to left, #000 35%, transparent 100%);
+}
+.page-hero--light .page-hero__bg-figure img {
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+  -webkit-mask-image: linear-gradient(to left, #000 28%, transparent 100%);
+  mask-image: linear-gradient(to left, #000 28%, transparent 100%);
 }
 
 /* ==========================================================================
@@ -1984,13 +2096,13 @@ button {
 }
 .contact-info-card__figure {
   position: absolute;
-  right: -24px;
-  bottom: -24px;
-  width: 240px;
-  opacity: 0.24;
+  right: -12px;
+  bottom: -12px;
+  width: 300px;
+  opacity: 0.36;
   mix-blend-mode: lighten;
-  -webkit-mask-image: radial-gradient(ellipse 70% 72% at 55% 50%, #000 50%, transparent 98%);
-  mask-image: radial-gradient(ellipse 70% 72% at 55% 50%, #000 50%, transparent 98%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 78% at 62% 58%, #000 45%, transparent 98%);
+  mask-image: radial-gradient(ellipse 80% 78% at 62% 58%, #000 45%, transparent 98%);
   pointer-events: none;
 }
 .contact-row {
