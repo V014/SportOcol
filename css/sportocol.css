@@ -884,9 +884,9 @@ button {
 }
 .hero-poster__display {
   font-family: var(--font-display);
-  font-size: clamp(3.9rem, 12.6vw, 11.4rem);
+  font-size: clamp(3.6rem, 11.4vw, 9.4rem);
   font-weight: 900;
-  line-height: 0.84;
+  line-height: 0.86;
   letter-spacing: -0.025em;
   text-transform: uppercase;
   color: var(--ink-primary);
@@ -1007,13 +1007,16 @@ button {
   .hero-poster__headline-wrap {
     position: absolute;
     inset-inline: 0;
-    top: 2%;
+    top: 1.5%;
     z-index: 2;
+  }
+  .hero-poster__display {
+    white-space: nowrap;
   }
   .hero-poster__figure {
     grid-column: 2;
-    width: min(100%, 455px);
-    margin: 4.5rem auto -4.5rem;
+    width: min(100%, 445px);
+    margin: 3.8rem auto -2.8rem;
   }
   .hero-specs--left {
     grid-column: 1;
@@ -1670,6 +1673,7 @@ button {
   z-index: 1;
 }
 .page-hero__bg-figure img {
+  mix-blend-mode: lighten;
   -webkit-mask-image: radial-gradient(ellipse 68% 72% at 50% 45%, #000 50%, transparent 98%);
   mask-image: radial-gradient(ellipse 68% 72% at 50% 45%, #000 50%, transparent 98%);
 }
@@ -1984,6 +1988,9 @@ button {
   bottom: -24px;
   width: 240px;
   opacity: 0.24;
+  mix-blend-mode: lighten;
+  -webkit-mask-image: radial-gradient(ellipse 70% 72% at 55% 50%, #000 50%, transparent 98%);
+  mask-image: radial-gradient(ellipse 70% 72% at 55% 50%, #000 50%, transparent 98%);
   pointer-events: none;
 }
 .contact-row {
